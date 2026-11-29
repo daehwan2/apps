@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """apps.json 을 검사하고 게임별 소개 페이지(g/<id>/index.html)와 sitemap.xml 을 만든다.
-apps.json 을 고친 뒤 커밋 전에 돌린다: python3 tools/build.py"""
+커밋할 때 자동으로 돈다(tools/pre-commit). 손으로 돌릴 때: python3 tools/build.py"""
 import html, json, os, shutil, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

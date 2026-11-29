@@ -5,7 +5,7 @@
 
 - `apps.json` 앱 목록 (하나뿐인 원본)
 - `index.html` 전체 목록: 찾기, 장르, 새로 나온 게임, 오늘의 추천
-- `g/<id>/` 게임별 소개 페이지 (`tools/build.py` 가 만든다. 손으로 고치지 않는다)
+- `g/<id>/` 게임별 소개 페이지 (커밋할 때 `tools/build.py` 가 만든다. 손으로 고치지 않는다)
 - `go.html?a=<id>` 앱 하나로 바로 보내는 주소
 - `shots/<id>/1.jpg ~ 3.jpg` 소개 페이지 스크린샷, `og.jpg` 공유 미리보기 그림 (없어도 된다)
 
@@ -29,8 +29,8 @@
 1. `icons/<id>.png` 에 256x256 아이콘을 넣는다.
 2. `apps.json` 의 `apps` 맨 위에 한 줄 추가한다.
 3. (있으면) 스크린샷을 `shots/<id>/` 에 넣는다.
-4. `python3 tools/build.py` 를 돌린다. apps.json 을 검사하고 소개 페이지와 sitemap.xml 을 다시 만든다.
-5. 커밋하고 push 하면 배포된다.
+4. 커밋하고 push 하면 배포된다. 커밋할 때 `tools/build.py` 가 자동으로 돌아 apps.json 을 검사하고 소개 페이지와 sitemap.xml 을 다시 만든다. apps.json 에 문제가 있으면 커밋이 멈춘다.
+   (자동 실행은 `.git/hooks/pre-commit` 에 들어 있다. 저장소를 새로 받으면 `cp tools/pre-commit .git/hooks/pre-commit` 를 한 번 해 준다.)
 
 ## 출처 추적
 주소 끝에 `?s=yt`(유튜브), `?s=ig`(인스타), `?s=th`(스레드)를 붙여 건다. 게임 안에서는 `cross`, 소개 페이지로 바로 들어오면 `web`.
