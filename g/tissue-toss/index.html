@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>휴지 버리기 | 무료 캐주얼 게임</title>
+<meta name="description" content="바람을 읽고 휴지통에 쏙! 60판 던지기 게임 아이폰과 안드로이드에서 무료로 받을 수 있어요.">
+<link rel="canonical" href="https://daehwan2.github.io/apps/g/tissue-toss/">
+<meta property="og:title" content="휴지 버리기 | 무료 캐주얼 게임">
+<meta property="og:description" content="바람을 읽고 휴지통에 쏙! 60판 던지기 게임">
+<meta property="og:image" content="https://daehwan2.github.io/apps/shots/tissue-toss/og.jpg">
+<meta property="og:url" content="https://daehwan2.github.io/apps/g/tissue-toss/">
+<link rel="icon" href="../../icons/tissue-toss.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<main style="--c:#ffd23f">
+  <a class="back" id="back" href="../../">← 김대환이 만든 앱 모음</a>
+  <div class="hero">
+    <img src="../../icons/tissue-toss.png" alt="휴지 버리기 아이콘" width="112" height="112">
+    <div><span class="tag">캐주얼 게임</span><h1>휴지 버리기</h1><p>바람을 읽고 휴지통에 쏙! 60판 던지기 게임</p></div>
+  </div>
+  <div class="btns" id="btns"><a class="btn" data-os="ios" href="https://apps.apple.com/kr/app/id6837565461?pt=127290265&amp;ct=web&amp;mt=8">App Store</a><a class="btn" data-os="android" href="https://play.google.com/store/apps/details?id=com.tissuetoss.game&amp;referrer=utm_source%3Dweb%26utm_medium%3Dpage%26utm_campaign%3Dtissue-toss">Google Play</a></div>
+  <div class="shots"><img src="../../shots/tissue-toss/1.jpg" alt="휴지 버리기 화면 1" loading="lazy"><img src="../../shots/tissue-toss/2.jpg" alt="휴지 버리기 화면 2" loading="lazy"><img src="../../shots/tissue-toss/3.jpg" alt="휴지 버리기 화면 3" loading="lazy"></div>
+  <h2>다른 게임</h2>
+  <div class="row"><a class="mini" style="--c:#4a5fc1" href="../bag-check/"><img src="../../icons/bag-check.png" alt="" loading="lazy" width="72" height="72"><span>수학여행 가방 검사</span></a><a class="mini" style="--c:#2f7d76" href="../dino-sneak/"><img src="../../icons/dino-sneak.png" alt="" loading="lazy" width="72" height="72"><span>공룡 몰래 하기</span></a><a class="mini" style="--c:#ff7030" href="../paddle-kayak/"><img src="../../icons/paddle-kayak.png" alt="" loading="lazy" width="72" height="72"><span>영차영차 카약</span></a><a class="mini" style="--c:#e2574c" href="../stitch-realm/"><img src="../../icons/stitch-realm.png" alt="" loading="lazy" width="72" height="72"><span>한 땀 왕국</span></a><a class="mini" style="--c:#2f62b5" href="../canal-village/"><img src="../../icons/canal-village.png" alt="" loading="lazy" width="72" height="72"><span>물길 마을</span></a><a class="mini" style="--c:#ffd23f" href="../cat-lure/"><img src="../../icons/cat-lure.png" alt="" loading="lazy" width="72" height="72"><span>고양이 꼬시기</span></a></div>
+  <footer>무료 · 광고 포함<br>© 김대환</footer>
+</main>
+<script src="../../apps.js"></script>
+<script>
+  // 기기에 맞는 스토어 단추만 남기고, 들어온 출처(?s=)를 스토어 주소에 실어 보낸다.
+  var app = {"id": "tissue-toss", "ios": "6837565461", "android": "com.tissuetoss.game"}, os = detectOS(), src = srcTag() || "web", box = document.getElementById("btns");
+  [].slice.call(box.children).forEach(function (b) {
+    var kind = b.getAttribute("data-os");
+    b.href = storeUrl(app, kind, src);
+    if (os !== "other" && storeUrl(app, os, src)) { if (kind === os) b.textContent = "무료로 받기"; else b.remove(); }
+  });
+  if (srcTag()) document.getElementById("back").href += "?s=" + srcTag();
+</script>
+</body>
+</html>
