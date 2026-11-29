@@ -17,9 +17,24 @@ window.APPS = [
   { id: "nyong", type: "앱", color: "#3fa9f5", name: "뇽뇽이", desc: "습관 만들기, 66일 챌린지", ios: "6664070484", android: "com.sixsixdaylaw" },
 ];
 
-window.storeUrl = function (app, os) {
-  if (os === "ios" && app.ios) return "https://apps.apple.com/kr/app/id" + app.ios;
-  if (os === "android" && app.android) return "https://play.google.com/store/apps/details?id=" + app.android;
+// 출처 추적: 프로필 링크에 ?s=yt(유튜브) / ig(인스타) / th(스레드) 를 붙이면 스토어 주소에 실려 간다.
+// 안드로이드는 Play 콘솔 "사용자 획득 > UTM 소스", 아이폰은 앱스토어 커넥트 "캠페인"에서 보인다.
+// IOS_PT 는 앱스토어 커넥트 제공자 ID. 비어 있으면 아이폰 쪽은 추적 없이 그냥 보낸다.
+window.IOS_PT = "";
+window.srcTag = function () {
+  var s = new URLSearchParams(location.search).get("s") || "";
+  return /^[a-z0-9_-]{1,20}$/.test(s) ? s : "";
+};
+window.storeUrl = function (app, os, src) {
+  src = src || "hub";
+  if (os === "ios" && app.ios) {
+    var u = "https://apps.apple.com/kr/app/id" + app.ios;
+    return window.IOS_PT ? u + "?pt=" + window.IOS_PT + "&ct=" + src + "&mt=8" : u;
+  }
+  if (os === "android" && app.android) {
+    var ref = "utm_source=" + src + "&utm_medium=profile&utm_campaign=" + app.id;
+    return "https://play.google.com/store/apps/details?id=" + app.android + "&referrer=" + encodeURIComponent(ref);
+  }
   return "";
 };
 window.detectOS = function () {

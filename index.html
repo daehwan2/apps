@@ -73,14 +73,14 @@
 </main>
 <script src="apps.js"></script>
 <script>
-  var os = detectOS(), list = document.getElementById("list"), filter = "전체";
+  var os = detectOS(), src = srcTag(), list = document.getElementById("list"), filter = "전체";
   function card(a) {
-    var mine = storeUrl(a, os), el, btns = "";
+    var mine = storeUrl(a, os, src), el, btns = "";
     if (mine) { el = document.createElement("a"); el.href = mine; btns = '<span class="btn">받기</span>'; }
     else {
       el = document.createElement("div");
-      if (a.ios) btns += '<a class="btn" href="' + storeUrl(a, "ios") + '">App Store</a>';
-      if (a.android) btns += '<a class="btn" href="' + storeUrl(a, "android") + '">Google Play</a>';
+      if (a.ios) btns += '<a class="btn" href="' + storeUrl(a, "ios", src) + '">App Store</a>';
+      if (a.android) btns += '<a class="btn" href="' + storeUrl(a, "android", src) + '">Google Play</a>';
     }
     el.className = "app"; el.style.setProperty("--c", a.color || "#888");
     el.innerHTML = '<div class="top"><img src="icons/' + a.id + '.png" alt=""><div><span class="tag"></span>' +
