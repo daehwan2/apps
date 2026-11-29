@@ -20,7 +20,7 @@ window.APPS = [
 // 출처 추적: 프로필 링크에 ?s=yt(유튜브) / ig(인스타) / th(스레드) 를 붙이면 스토어 주소에 실려 간다.
 // 안드로이드는 Play 콘솔 "사용자 획득 > UTM 소스", 아이폰은 앱스토어 커넥트 "캠페인"에서 보인다.
 // IOS_PT 는 앱스토어 커넥트 제공자 ID. 비어 있으면 아이폰 쪽은 추적 없이 그냥 보낸다.
-window.IOS_PT = "";
+window.IOS_PT = "127290265";
 window.srcTag = function () {
   var s = new URLSearchParams(location.search).get("s") || "";
   return /^[a-z0-9_-]{1,20}$/.test(s) ? s : "";
