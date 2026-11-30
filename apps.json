@@ -1,6 +1,7 @@
 {
 "v": 1,
 "apps": [
+{"id": "domino-topple", "type": "게임", "genre": "퍼즐", "color": "#18a69c", "name": "와르르 도미노", "desc": "도미노를 세워서 톡! 끝까지 넘기는 물리 퍼즐 60판", "name_en": "Domino Topple", "desc_en": "Line up dominoes and tap. 60 physics puzzles", "ios": "6840229757", "android": "com.dominotopple.game", "released": "2026-11-30", "push": 2},
 {"id": "paddle-kayak", "type": "게임", "genre": "레이싱", "color": "#ff7030", "name": "영차영차 카약", "desc": "왼쪽 오른쪽 번갈아 노 젓기! 네 물길 60판 카약 경주", "ios": "6839649710", "android": "com.paddlekayak.game", "released": "2026-11-28", "push": 2},
 {"id": "stitch-realm", "type": "게임", "genre": "퍼즐", "color": "#e2574c", "name": "한 땀 왕국", "desc": "조각을 천 위에 수놓아 점수를 모으는 블록 퍼즐 60판", "name_en": "Stitch Realm", "desc_en": "Stitch pieces onto the cloth and score. 60 block puzzles", "ios": "6839574260", "android": "com.stitchrealm.game", "released": "2026-11-28", "push": 1},
 {"id": "bag-check", "type": "게임", "genre": "캐주얼", "color": "#4a5fc1", "name": "수학여행 가방 검사", "desc": "선생님이 되어 가방 속 숨긴 물건을 찾아라! 소지품 검사 60판", "ios": "6838589372", "android": "com.bagcheck.game", "released": "2026-11-26", "push": 2},
