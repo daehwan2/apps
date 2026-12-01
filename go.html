@@ -12,7 +12,8 @@
   var id = new URLSearchParams(location.search).get("a"), back = "./" + (srcTag() ? "?s=" + srcTag() : "");
   loadApps().then(function (apps) {
     var app = apps.filter(function (x) { return x.id === id; })[0];
-    location.replace((app && storeUrl(app, detectOS(), srcTag())) || back);
+    var os = detectOS(), to = (app && storeUrl(app, os, srcTag())) || back;
+    trackThen("go_redirect", { app_id: id || "", store: os, src: srcTag() || "hub" }, function () { location.replace(to); });
   }).catch(function () { location.replace(back); });
 </script>
 </body>

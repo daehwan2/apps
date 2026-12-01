@@ -14,15 +14,50 @@ window.srcTag = function () {
 };
 window.storeUrl = function (app, os, src) {
   src = src || "hub";
+  var url = "";
   if (os === "ios" && app.ios) {
     var u = "https://apps.apple.com/kr/app/id" + app.ios;
-    return window.IOS_PT ? u + "?pt=" + window.IOS_PT + "&ct=" + src + "&mt=8" : u;
-  }
-  if (os === "android" && app.android) {
+    url = window.IOS_PT ? u + "?pt=" + window.IOS_PT + "&ct=" + src + "&mt=8" : u;
+  } else if (os === "android" && app.android) {
     var ref = "utm_source=" + src + "&utm_medium=profile&utm_campaign=" + app.id;
-    return "https://play.google.com/store/apps/details?id=" + app.android + "&referrer=" + encodeURIComponent(ref);
+    url = "https://play.google.com/store/apps/details?id=" + app.android + "&referrer=" + encodeURIComponent(ref);
   }
-  return "";
+  if (url) STORE_LINKS[url] = { app_id: app.id, store: os, src: src };
+  return url;
+};
+
+// 방문 집계(구글 애널리틱스 4, 속성 "뇽앱 모음"). 보는 곳: analytics.google.com > 뇽앱 모음
+//   - 방문: 주소의 ?s=출처 를 utm_source 로 넘겨 "트래픽 획득" 보고서에 출처(yt/ig/th/nyong/cross)별로 찍힌다
+//   - store_click: 스토어 단추를 누름 (app_id, store, src)
+//   - go_redirect: go.html 바로가기로 스토어에 보냄 (app_id, store, src)
+// 광고 맞춤 신호는 끈다. 집계가 막혀 있어도(차단 프로그램 등) 페이지는 그대로 동작한다.
+var GA_ID = "G-X6NQBQ8S7V", STORE_LINKS = {};
+window.dataLayer = window.dataLayer || [];
+function gtag() { window.dataLayer.push(arguments); }
+(function () {
+  if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname) || location.protocol === "file:") return;
+  var g = document.createElement("script");
+  g.async = true;
+  g.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+  document.head.appendChild(g);
+  var loc = location.href, s = window.srcTag();
+  if (s && !/[?&]utm_source=/.test(loc))
+    loc += (loc.indexOf("?") < 0 ? "?" : "&") + "utm_source=" + s + "&utm_medium=profile";
+  gtag("js", new Date());
+  gtag("config", GA_ID, { page_location: loc, allow_google_signals: false, allow_ad_personalization_signals: false });
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest("a[href]") : null, info = a && STORE_LINKS[a.href];
+    if (info) gtag("event", "store_click", { app_id: info.app_id, store: info.store, src: info.src, transport_type: "beacon" });
+  }, true);
+})();
+// 집계를 보낸 뒤(늦어도 wait 밀리초 뒤) 다음 일을 한다. go.html 이 스토어로 넘기기 전에 쓴다.
+window.trackThen = function (name, params, done, wait) {
+  var fired = false, go = function () { if (!fired) { fired = true; done(); } };
+  params = params || {};
+  params.event_callback = go;
+  params.transport_type = "beacon";
+  try { gtag("event", name, params); } catch (e) {}
+  setTimeout(go, wait || 500);
 };
 window.detectOS = function () {
   var ua = navigator.userAgent || "";
