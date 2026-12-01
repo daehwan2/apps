@@ -1,6 +1,7 @@
 {
 "v": 1,
 "apps": [
+{"id": "paint-brawl", "type": "게임", "genre": "액션", "color": "#2f6be0", "name": "물감 대난투", "desc": "방울이 떼를 몰아 봇들과 겨루는 물감 난투! 먼저 정한 킬을 채우면 1등", "ios": "6840805104", "android": "com.paintbrawl.game", "released": "2026-12-02", "push": 2},
 {"id": "pang-hold", "type": "게임", "genre": "캐주얼", "color": "#ff3d8b", "name": "꽉 잡아 팡팡", "desc": "DJ가 흔드는 디스코 원판 위에서 끝까지 버텨라! 놀이공원 4곳 60판", "name_en": "Hold On Pang Pang", "desc_en": "Keep your balance on a wild disco ride. 4 parks, 60 stages", "ios": "6841209711", "android": "com.panghold.game", "released": "2026-12-02", "push": 2},
 {"id": "rat-block", "type": "게임", "genre": "디펜스", "color": "#34466b", "name": "쥐떼 막기", "desc": "카드로 장수를 놓아 몰려오는 쥐떼를 막아라! 마을 10곳 디펜스", "name_en": "Rat Block", "desc_en": "Place guardian cards to hold back the rat swarm. 10 villages", "ios": "6840588867", "android": "com.ratblock.game", "released": "2026-12-01", "push": 2},
 {"id": "luge-rush", "type": "게임", "genre": "레이싱", "color": "#ee2e6b", "name": "쌩쌩 루지", "desc": "가속 버튼 없는 내리막 루지 경주! 루지장 8곳 48판", "name_en": "Luge Rush", "desc_en": "Downhill luge racing with no gas pedal. 48 races", "ios": "6840272001", "android": "com.lugerush.game", "released": "2026-12-01", "push": 2},
