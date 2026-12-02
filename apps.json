@@ -1,6 +1,7 @@
 {
 "v": 1,
 "apps": [
+{"id": "two-bound", "type": "게임", "genre": "스포츠", "color": "#ffd83d", "name": "투바운드", "desc": "운동장에서 하던 그 농구! 공이 두 번 튄 자리에서 쏘는 1대1, 친구와 2인용", "ios": "", "android": "com.twobound.game", "released": "2026-12-02", "push": 2},
 {"id": "paint-brawl", "type": "게임", "genre": "액션", "color": "#2f6be0", "name": "물감 대난투", "desc": "방울이 떼를 몰아 봇들과 겨루는 물감 난투! 먼저 정한 킬을 채우면 1등", "ios": "6840805104", "android": "com.paintbrawl.game", "released": "2026-12-02", "push": 2},
 {"id": "pang-hold", "type": "게임", "genre": "캐주얼", "color": "#ff3d8b", "name": "꽉 잡아 팡팡", "desc": "DJ가 흔드는 디스코 원판 위에서 끝까지 버텨라! 놀이공원 4곳 60판", "name_en": "Hold On Pang Pang", "desc_en": "Keep your balance on a wild disco ride. 4 parks, 60 stages", "ios": "6841209711", "android": "com.panghold.game", "released": "2026-12-02", "push": 2},
 {"id": "rat-block", "type": "게임", "genre": "디펜스", "color": "#34466b", "name": "쥐떼 막기", "desc": "카드로 장수를 놓아 몰려오는 쥐떼를 막아라! 마을 10곳 디펜스", "name_en": "Rat Block", "desc_en": "Place guardian cards to hold back the rat swarm. 10 villages", "ios": "6840588867", "android": "com.ratblock.game", "released": "2026-12-01", "push": 2},
