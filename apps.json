@@ -1,6 +1,7 @@
 {
 "v": 1,
 "apps": [
+{"id": "endless-climb", "type": "게임", "genre": "액션", "color": "#1b4a47", "name": "한 칸만 더", "desc": "떨어지면 쉼터부터 다시! 같은 구간 사람들과 실시간으로 같이 오르는 20km 점프 등반", "name_en": "One More Step", "desc_en": "Fall and climb it again. A 20 km jump climb with other climbers shown live", "ios": "6843335789", "android": "com.endlessclimb.game", "released": "2026-12-08", "push": 2},
 {"id": "solo-sniper", "type": "게임", "genre": "액션", "color": "#ff6a13", "name": "원샷 스나이퍼", "desc": "사거리 끝에서 쏘고 물러나라! 로봇의 눈을 피해 통신탑을 부수는 잠입 저격 30임무", "name_en": "One Shot Sniper", "desc_en": "Shoot from the edge of your range and fall back. 30 stealth sniper missions", "ios": "6842721663", "android": "com.solosniper.game", "released": "2026-12-05", "push": 2},
 {"id": "two-bound", "type": "게임", "genre": "스포츠", "color": "#ffd83d", "name": "투바운드", "desc": "운동장에서 하던 그 농구! 공이 두 번 튄 자리에서 쏘는 투바, 친구와 최대 4명", "ios": "6842026495", "android": "com.twobound.game", "released": "2026-12-02", "push": 2},
 {"id": "paint-brawl", "type": "게임", "genre": "액션", "color": "#2f6be0", "name": "물감 대난투", "desc": "방울이 떼를 몰아 봇들과 겨루는 물감 난투! 먼저 정한 킬을 채우면 1등", "ios": "6840805104", "android": "com.paintbrawl.game", "released": "2026-12-02", "push": 2},
