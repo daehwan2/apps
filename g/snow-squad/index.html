@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>꾹 눌러 눈싸움 | 무료 대전 게임</title>
+<meta name="description" content="꾹 눌러 모았다가 놓아서 던져라! 대원 셋을 끌어 숨기고 친구와 3 대 3 눈싸움 아이폰과 안드로이드에서 무료로 받을 수 있어요.">
+<link rel="canonical" href="https://daehwan2.github.io/apps/g/snow-squad/">
+<meta property="og:title" content="꾹 눌러 눈싸움 | 무료 대전 게임">
+<meta property="og:description" content="꾹 눌러 모았다가 놓아서 던져라! 대원 셋을 끌어 숨기고 친구와 3 대 3 눈싸움">
+<meta property="og:image" content="https://daehwan2.github.io/apps/shots/snow-squad/og.jpg">
+<meta property="og:url" content="https://daehwan2.github.io/apps/g/snow-squad/">
+<link rel="icon" href="../../icons/snow-squad.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<main style="--c:#3a6fb0">
+  <a class="back" id="back" href="../../">← 김대환이 만든 앱 모음</a>
+  <div class="hero">
+    <img src="../../icons/snow-squad.png" alt="꾹 눌러 눈싸움 아이콘" width="112" height="112">
+    <div><span class="tag">대전 게임</span><h1>꾹 눌러 눈싸움</h1><p>꾹 눌러 모았다가 놓아서 던져라! 대원 셋을 끌어 숨기고 친구와 3 대 3 눈싸움</p></div>
+  </div>
+  <div class="btns" id="btns"><a class="btn" data-os="ios" href="https://apps.apple.com/kr/app/id6845612367?pt=127290265&amp;ct=web&amp;mt=8">App Store</a><a class="btn" data-os="android" href="https://play.google.com/store/apps/details?id=com.nyong.snowsquad&amp;referrer=utm_source%3Dweb%26utm_medium%3Dpage%26utm_campaign%3Dsnow-squad">Google Play</a></div>
+  <div class="shots"><img src="../../shots/snow-squad/1.jpg" alt="꾹 눌러 눈싸움 화면 1" loading="lazy"><img src="../../shots/snow-squad/2.jpg" alt="꾹 눌러 눈싸움 화면 2" loading="lazy"><img src="../../shots/snow-squad/3.jpg" alt="꾹 눌러 눈싸움 화면 3" loading="lazy"></div>
+  <h2>다른 게임</h2>
+  <div class="row"><a class="mini" style="--c:#ff4f86" href="../fruits-bell/"><img src="../../icons/fruits-bell.png" alt="" loading="lazy" width="72" height="72"><span>후르츠 벨</span></a><a class="mini" style="--c:#111A38" href="../kaiju-run/"><img src="../../icons/kaiju-run.png" alt="" loading="lazy" width="72" height="72"><span>괴수다 튀어!</span></a><a class="mini" style="--c:#1b4a47" href="../endless-climb/"><img src="../../icons/endless-climb.png" alt="" loading="lazy" width="72" height="72"><span>한 칸만 더</span></a><a class="mini" style="--c:#ff6a13" href="../solo-sniper/"><img src="../../icons/solo-sniper.png" alt="" loading="lazy" width="72" height="72"><span>원샷 스나이퍼</span></a><a class="mini" style="--c:#ffd83d" href="../two-bound/"><img src="../../icons/two-bound.png" alt="" loading="lazy" width="72" height="72"><span>투바운드</span></a><a class="mini" style="--c:#2f6be0" href="../paint-brawl/"><img src="../../icons/paint-brawl.png" alt="" loading="lazy" width="72" height="72"><span>물감 대난투</span></a></div>
+  <footer>무료 · 광고 포함<br>© 김대환</footer>
+</main>
+<script src="../../apps.js"></script>
+<script>
+  // 기기에 맞는 스토어 단추만 남기고, 들어온 출처(?s=)를 스토어 주소에 실어 보낸다.
+  var app = {"id": "snow-squad", "ios": "6845612367", "android": "com.nyong.snowsquad"}, os = detectOS(), src = srcTag() || "web", box = document.getElementById("btns");
+  [].slice.call(box.children).forEach(function (b) {
+    var kind = b.getAttribute("data-os");
+    b.href = storeUrl(app, kind, src);
+    if (os !== "other" && storeUrl(app, os, src)) { if (kind === os) b.textContent = "무료로 받기"; else b.remove(); }
+  });
+  if (srcTag()) document.getElementById("back").href += "?s=" + srcTag();
+</script>
+</body>
+</html>
